@@ -1,0 +1,14 @@
+﻿# Environment variables and local secrets
+**/.env
+**/.env.*
+# Dependencies
+**/node_modules/
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+# Local package-manager credentials
+**/.npmrc
+**/.pypirc

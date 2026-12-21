@@ -1,0 +1,72 @@
+TASK MANAGEMENT SYSTEM
+======================
+
+1. PROJECT REQUIREMENTS
+
+Node.js
+MongoDB
+React.js
+Express.js
+
+2. BACKEND SETUP
+
+Open terminal and navigate to backend folder.
+
+cd backend
+
+Install dependencies:
+
+npm install
+
+Start backend server:
+
+node server.js
+
+Backend URL:
+http://localhost:5001
+
+3. FRONTEND SETUP
+
+Open another terminal and navigate to frontend folder.
+
+cd frontend
+
+Install dependencies:
+
+npm install
+
+Start frontend:
+
+npm run dev
+
+Frontend URL:
+http://localhost:5173
+
+4. RUN AUTOMATED TESTS
+
+Navigate to backend folder.
+
+npm test
+
+5. ENVIRONMENT VARIABLES
+
+PORT
+MONGO_URI
+JWT_SECRET
+EMAIL_USER
+EMAIL_PASS
+MONGO_URI_TEST
+
+Add the required values in backend/.env.
+
+6. APPLICATION FEATURES
+
+Admin Login
+Role Based Authentication
+User Creation
+Task Management
+Task Status History
+Employee Comments
+Task Reporting
+Email Notifications
+Automated Testing
